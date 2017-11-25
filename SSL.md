@@ -6,3 +6,4 @@
 * before that permission need to be modified by followind shell cmd
 `sudo chown -R hvpulok archive`
 * rename key relevant files to cert.pem and key.pem
+* Add process.env.NODE_ENV = 'secure' in config/env/local-production.js
