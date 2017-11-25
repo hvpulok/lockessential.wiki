@@ -1,0 +1,8 @@
+
+
+* Run gulp prod (normal http mode)
+* [https://certbot.eff.org/#ubuntuxenial-other](https://certbot.eff.org/#ubuntuxenial-other)
+* copy certificates in ./lockessential/config/sslcerts folder from ~/etc/letsencrypt/archive
+* before that permission need to be modified by followind shell cmd
+`sudo chown -R hvpulok archive`
+* rename key relevant files to cert.pem and key.pem
