@@ -5,6 +5,17 @@
 # MongodDB
 [https://www.howtoforge.com/tutorial/install-mongodb-on-ubuntu-16.04/](https://www.howtoforge.com/tutorial/install-mongodb-on-ubuntu-16.04/)
 
+# Public server:
+* [https://stackoverflow.com/a/23281417/5178733](https://stackoverflow.com/a/23281417/5178733)
+```
+sudo apt-get install libcap2-bin
+sudo setcap cap_net_bind_service=+ep `readlink -f \`which node\``
+```
+
+
+* https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps
+
+
 # Node env variables:
 * NODE_ENV
 * DOMAIN
