@@ -11,12 +11,12 @@
 sudo apt-get install libcap2-bin
 sudo setcap cap_net_bind_service=+ep `readlink -f \`which node\``
 ```
+* https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps
+
+
 # Port forwarding:
 Enable port forwarding in Router. Check open ports status in below link:
 https://www.yougetsignal.com/tools/open-ports/
-
-* https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps
-
 
 # Node env variables:
 * NODE_ENV
