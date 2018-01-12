@@ -13,3 +13,9 @@
 # Restore to local host or specified uri
 - update URI in restore.js
 - run cmd: `node restore.js`
+- If duplicate keys found, then one way to solve is, remove existing db and then restore:
+```bash
+mongo
+use my_manager
+db.dropDatabase()
+```
