@@ -1,0 +1,3 @@
+- Download the docker-compose.yml file in server and put it in empty folder.
+- Update the env variables
+- Follow this : https://docs.docker.com/get-started/part3/
